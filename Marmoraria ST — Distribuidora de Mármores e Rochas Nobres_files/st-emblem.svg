@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <circle cx="40" cy="40" r="38" stroke="#ffffff" stroke-width="0.85"/>
+  <circle cx="40" cy="40" r="33.5" stroke="#ffffff" stroke-width="0.4" stroke-opacity="0.4"/>
+  <!-- Bloco isométrico de mármore com plano de corte em chapas -->
+  <polygon points="40,16 61,28 40,40 19,28" stroke="#ffffff" stroke-width="0.9" stroke-linejoin="round"/>
+  <polygon points="19,28 40,40 40,64 19,52" stroke="#ffffff" stroke-width="0.9" stroke-linejoin="round"/>
+  <polygon points="61,28 40,40 40,64 61,52" stroke="#ffffff" stroke-width="0.9" stroke-linejoin="round"/>
+  <!-- Linhas de serrada de chapas (desdobramento do bloco) -->
+  <line x1="26" y1="24" x2="47" y2="36" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.7"/>
+  <line x1="33" y1="20" x2="54" y2="32" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.7"/>
+  <line x1="47" y1="36" x2="47" y2="60" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.7"/>
+  <line x1="54" y1="32" x2="54" y2="56" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.7"/>
+  <!-- Veio diagonal sutil na face esquerda -->
+  <path d="M19 36 C25 39, 31 46, 40 50" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.55"/>
+  <path d="M23 54 C29 50, 34 55, 40 58" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.4"/>
+</svg>
